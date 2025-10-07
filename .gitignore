@@ -11,3 +11,33 @@ node_modules/
 dist/
 *.pyc
 __pycache__/
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Model and data files
+*.h5
+*.hdf5
+*.pkl
+*.ckpt
+
+# Large binaries
+*.dll
+*.so
+*.dylib
+
+# Logs and temp files
+*.log
+*.tmp
+
+# IDE / Editor configs
+.vscode/
+.idea/
